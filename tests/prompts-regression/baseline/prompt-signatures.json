@@ -1,0 +1,205 @@
+{
+  "setId": "ultrasound-capture-gate-prompt-regression",
+  "setVersion": "r1",
+  "promptFamilyVersion": "p1",
+  "schemaVersions": {
+    "judge_capture": "s1",
+    "suggest_remediation": "s1"
+  },
+  "cases": {
+    "clean": [
+      "ACC-CLEAN-001",
+      "ACC-CLEAN-002"
+    ],
+    "combination": [
+      "ACC-COMBO-001",
+      "ACC-COMBO-002"
+    ],
+    "note_conflict": [
+      "ACC-NOTE-001",
+      "ACC-NOTE-002"
+    ],
+    "dirty": [
+      "ACC-DIRTY-001",
+      "ACC-DIRTY-002"
+    ]
+  },
+  "signatures": [
+    {
+      "caseId": "ACC-CLEAN-001",
+      "category": "clean",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "4823b28b5b0322df",
+      "blocking": false,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-CLEAN-001",
+      "category": "clean",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "f750662c6fad250b",
+      "blocking": false,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-CLEAN-002",
+      "category": "clean",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "d341ebe5f8e0a40f",
+      "blocking": false,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-CLEAN-002",
+      "category": "clean",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "4ccb1d0450152bff",
+      "blocking": false,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-COMBO-001",
+      "category": "combination",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "5448f65b771b654b",
+      "blocking": true,
+      "missingCount": 1
+    },
+    {
+      "caseId": "ACC-COMBO-001",
+      "category": "combination",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "0cff9bdf0501039f",
+      "blocking": true,
+      "missingCount": 1
+    },
+    {
+      "caseId": "ACC-COMBO-002",
+      "category": "combination",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "d236b183315dc66b",
+      "blocking": true,
+      "missingCount": 2
+    },
+    {
+      "caseId": "ACC-COMBO-002",
+      "category": "combination",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "942bd67363e698b0",
+      "blocking": true,
+      "missingCount": 2
+    },
+    {
+      "caseId": "ACC-NOTE-001",
+      "category": "note_conflict",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "5c69954d442ece96",
+      "blocking": false,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-NOTE-001",
+      "category": "note_conflict",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "17964e0caf6d32f5",
+      "blocking": false,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-NOTE-002",
+      "category": "note_conflict",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "8bff9867870dbf39",
+      "blocking": true,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-NOTE-002",
+      "category": "note_conflict",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "011e39567209f121",
+      "blocking": true,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-DIRTY-001",
+      "category": "dirty",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "9993fd3d82d83346",
+      "blocking": true,
+      "missingCount": 1
+    },
+    {
+      "caseId": "ACC-DIRTY-001",
+      "category": "dirty",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "4eed3799548f39bd",
+      "blocking": true,
+      "missingCount": 1
+    },
+    {
+      "caseId": "ACC-DIRTY-002",
+      "category": "dirty",
+      "templateId": "judge_capture",
+      "promptVersion": "p1.judge-capture",
+      "schemaVersion": "s1",
+      "systemDigest": "b1753a6ea2dfe50e",
+      "userDigest": "a2efc644de3e4b51",
+      "blocking": false,
+      "missingCount": 0
+    },
+    {
+      "caseId": "ACC-DIRTY-002",
+      "category": "dirty",
+      "templateId": "suggest_remediation",
+      "promptVersion": "p1.suggest-remediation",
+      "schemaVersion": "s1",
+      "systemDigest": "9a3cc4621b2e635b",
+      "userDigest": "ca8e6e62e84ad927",
+      "blocking": false,
+      "missingCount": 0
+    }
+  ]
+}

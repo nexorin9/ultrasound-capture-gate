@@ -1,0 +1,39 @@
+{
+  "name": "ultrasound-capture-gate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "超声图像采集准入系统：常驻服务 + MLLP 入站监听 + 一屏实时看板，技师按下采集时即刻判定能否准入，组长确认后才回写 PACS。",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "export:baseline": "tsx scripts/export-baseline.ts",
+    "export:handover": "tsx scripts/export-hand-over.ts",
+    "compare:gate": "tsx scripts/compare-gate.ts",
+    "bench:gate": "tsx scripts/bench-gate.ts",
+    "scale:accept": "tsx scripts/scale-accept.ts",
+    "test:prompts": "tsx scripts/prompts-regression.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "iconv-lite": "^0.6.3",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.17.6",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.4"
+  }
+}

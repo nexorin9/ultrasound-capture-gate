@@ -1,0 +1,37 @@
+# 运行时与敏感文件
+.env
+.env.local
+*.pem
+*.key
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+target/
+
+# 运行时数据与日志（状态库、日志、临时文件）
+data/
+logs/
+*.log
+*.tmp
+*.temp
+
+# 缓存
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vitest/
+
+# 编辑器
+.idea/
+.DS_Store
+
+# round 元数据，不随项目发布
+score.json
+task.json
+progress.txt

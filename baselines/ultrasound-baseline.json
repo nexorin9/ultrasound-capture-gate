@@ -1,0 +1,74 @@
+{
+  "version": "2026.10.1",
+  "source": "ultrasound-baseline.json",
+  "note": "超声采集参数容差基线：按部位档 × 检查类型分档。单位与设备上报口径一致，边界值算界内（闭区间）。急诊/床旁按 check type 择档；同部位命中多档时取命中最长关键词的档。此文件为随仓库分发的基线资产，现场可复制一份改后用 BASELINE_PATH 覆盖。",
+  "defaultTier": "默认",
+  "tolerance": {
+    "FREQ": 1.0,
+    "DEPTH": 1.0,
+    "GAIN": 5,
+    "FRAME_RATE": 2
+  },
+  "timeWindowMinutes": {
+    "常规": 1440,
+    "急诊": 60,
+    "床旁": 1440
+  },
+  "tiers": [
+    {
+      "tier": "腹部",
+      "bodyParts": ["腹", "肝", "胆", "胰", "脾", "肾", "肠", "盆腔"],
+      "examTypes": [],
+      "ranges": {
+        "FREQ": { "min": 2, "max": 6, "unit": "MHz" },
+        "DEPTH": { "min": 4, "max": 20, "unit": "cm" },
+        "GAIN": { "min": 30, "max": 80, "unit": "dB" },
+        "FRAME_RATE": { "min": 15, "max": 40, "unit": "fps" }
+      }
+    },
+    {
+      "tier": "心脏",
+      "bodyParts": ["心", "心超"],
+      "examTypes": ["常规", "急诊"],
+      "ranges": {
+        "FREQ": { "min": 2, "max": 5, "unit": "MHz" },
+        "DEPTH": { "min": 8, "max": 24, "unit": "cm" },
+        "GAIN": { "min": 40, "max": 90, "unit": "dB" },
+        "FRAME_RATE": { "min": 20, "max": 60, "unit": "fps" }
+      }
+    },
+    {
+      "tier": "浅表",
+      "bodyParts": ["浅表", "甲状腺", "乳腺", "皮下", "淋巴结", "阴"],
+      "examTypes": ["常规", "床旁"],
+      "ranges": {
+        "FREQ": { "min": 6, "max": 15, "unit": "MHz" },
+        "DEPTH": { "min": 1, "max": 5, "unit": "cm" },
+        "GAIN": { "min": 20, "max": 70, "unit": "dB" },
+        "FRAME_RATE": { "min": 15, "max": 60, "unit": "fps" }
+      }
+    },
+    {
+      "tier": "血管",
+      "bodyParts": ["血管", "颈动脉", "颈", "静脉", "动脉", "肾动脉", "下静脉"],
+      "examTypes": [],
+      "ranges": {
+        "FREQ": { "min": 3, "max": 10, "unit": "MHz" },
+        "DEPTH": { "min": 2, "max": 10, "unit": "cm" },
+        "GAIN": { "min": 30, "max": 80, "unit": "dB" },
+        "FRAME_RATE": { "min": 15, "max": 45, "unit": "fps" }
+      }
+    },
+    {
+      "tier": "默认",
+      "bodyParts": [],
+      "examTypes": [],
+      "ranges": {
+        "FREQ": { "min": 1, "max": 15, "unit": "MHz" },
+        "DEPTH": { "min": 1, "max": 25, "unit": "cm" },
+        "GAIN": { "min": 10, "max": 100, "unit": "dB" },
+        "FRAME_RATE": { "min": 10, "max": 70, "unit": "fps" }
+      }
+    }
+  ]
+}
